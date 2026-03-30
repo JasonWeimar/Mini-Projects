@@ -1,0 +1,6 @@
+
+# AWS infrastructure config files — contain account IDs
+github-profile-lookup/acm-validation.json
+github-profile-lookup/cf-distribution.json
+github-profile-lookup/dns-record.json
+github-profile-lookup/s3-bucket-policy.json

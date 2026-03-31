@@ -4,6 +4,8 @@
 
 ---
 
+![github-profile-lookup-demo-image](./public/github-profile-lookup-demo-image.png)
+
 ## Overview
 
 A React/Vite front-end project that queries the GitHub Users REST API and renders profile data into a glass-morphism card. Built as a deliberate JavaScript and AWS deployment refresher — the code is annotated to walk through every step of the request lifecycle: form event capture, `fetch()`, Promise resolution, JSON parsing, destructuring, and DOM injection via React state. Deployed to AWS using S3 + CloudFront OAC + Route 53 as a subdomain of an existing portfolio domain.

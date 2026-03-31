@@ -1,6 +1,6 @@
-# small-projects
+# Mini-Projects
 
-A growing collection of shipped projects across front-end, back-end, AWS deployment, and full-stack — multiple languages, real infrastructure, production deployed.
+A growing collection of documented & shipped projects, across - Front/Back-end, AWS, and Full-Stack. Real infrastructure, production deployed.
 
 ---
 
